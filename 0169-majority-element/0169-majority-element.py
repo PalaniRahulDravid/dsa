@@ -6,4 +6,5 @@ class Solution:
                 temp[i]+=1
             else:
                 temp[i] = 1
-        return max(temp,key = temp.get)
+            if temp[i]>len(nums)/2:
+                return i
