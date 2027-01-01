@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PalaniRahulDravid/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/PalaniRahulDravid/dsa/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PalaniRahulDravid/dsa/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/PalaniRahulDravid/dsa/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/PalaniRahulDravid/dsa/tree/master/0303-range-sum-query-immutable) |
@@ -25,12 +26,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PalaniRahulDravid/dsa/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PalaniRahulDravid/dsa/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/PalaniRahulDravid/dsa/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PalaniRahulDravid/dsa/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PalaniRahulDravid/dsa/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/PalaniRahulDravid/dsa/tree/master/0217-contains-duplicate) |
 ## Prefix Sum
 |  |
@@ -60,10 +63,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PalaniRahulDravid/dsa/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/PalaniRahulDravid/dsa/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PalaniRahulDravid/dsa/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/PalaniRahulDravid/dsa/tree/master/0283-move-zeroes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PalaniRahulDravid/dsa/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PalaniRahulDravid/dsa/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
